@@ -3,99 +3,158 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Nocturne — Built for the quiet hours</title>
-  <meta name="description" content="Nocturne is a calm, focused workspace for the hours when the world is asleep. Minimal by design. Silent by default." />
+  <title>Nocturne — Quiet, engineered.</title>
+  <meta name="description" content="Nocturne is a workspace reduced to its essence — geometric, deliberate, and impossibly calm." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%99%3C/text%3E%3C/svg%3E" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2309090A'/%3E%3Ccircle cx='50' cy='50' r='26' fill='none' stroke='%23E3C486' stroke-width='6'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <canvas id="stars" aria-hidden="true"></canvas>
-  <div class="glow glow--one" aria-hidden="true"></div>
-  <div class="glow glow--two" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <div class="grid-lines" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
 
   <header class="nav" id="nav">
     <div class="nav__inner">
-      <a class="nav__brand" href="#top">Nocturne</a>
+      <a class="brand" href="#top">
+        <span class="brand__mark" aria-hidden="true"></span>
+        NOCTURNE
+      </a>
       <nav class="nav__links" aria-label="Primary">
-        <a href="#features">Features</a>
-        <a href="#philosophy">Philosophy</a>
+        <a href="#system">System</a>
+        <a href="#ethos">Ethos</a>
         <a href="#access">Access</a>
       </nav>
-      <a class="btn btn--small" href="#access">Get early access</a>
+      <a class="btn btn--small magnetic" href="#access"><span>Get access</span></a>
     </div>
   </header>
 
   <main id="top">
+    <!-- ============ HERO ============ -->
     <section class="hero">
-      <p class="hero__eyebrow reveal">Now in private beta</p>
-      <h1 class="hero__title reveal">Built for the<br /><em>quiet hours.</em></h1>
+      <div class="rings" aria-hidden="true">
+        <div class="ring ring--1"></div>
+        <div class="ring ring--2"></div>
+        <div class="ring ring--3"><span class="ring__dot"></span></div>
+        <div class="ring__core"></div>
+      </div>
+
+      <p class="hero__eyebrow reveal">Private beta — Nocturne 01</p>
+      <h1 class="hero__title">
+        <span class="line-mask"><span class="line reveal">Quiet,</span></span>
+        <span class="line-mask"><span class="line reveal">engineered<span class="dot-accent">.</span></span></span>
+      </h1>
       <p class="hero__sub reveal">
-        Nocturne is a calm workspace for the hours when the world is asleep.
-        No feeds, no noise, no clutter — just you and the work that matters.
+        A workspace reduced to its essence. Geometric, deliberate,
+        and impossibly calm — every pixel earning its place.
       </p>
       <div class="hero__actions reveal">
-        <a class="btn" href="#access">Request access</a>
-        <a class="btn btn--ghost" href="#features">See how it works</a>
+        <a class="btn magnetic" href="#access"><span>Request access</span></a>
+        <a class="btn btn--ghost magnetic" href="#system"><span>Explore the system</span></a>
       </div>
       <div class="hero__meta reveal">
-        <span>Minimal by design</span><i></i><span>Silent by default</span><i></i><span>Yours entirely</span>
+        <div><strong>01</strong><span>Surface</span></div>
+        <div><strong>00</strong><span>Distractions</span></div>
+        <div><strong>24<span class="unit">k</span></strong><span>On the waitlist</span></div>
       </div>
     </section>
 
-    <section class="section" id="features">
-      <p class="section__eyebrow reveal">Features</p>
-      <h2 class="section__title reveal">Everything you need.<br /><em>Nothing you don't.</em></h2>
-      <div class="cards">
-        <article class="card reveal">
-          <div class="card__icon">◐</div>
-          <h3>Focus mode</h3>
-          <p>One task, one surface. Everything else fades to black until you're ready for it.</p>
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Precision</span><i></i><span>Stillness</span><i></i><span>Craft</span><i></i><span>Restraint</span><i></i><span>Depth</span><i></i><span>Clarity</span><i></i>
+        <span>Precision</span><i></i><span>Stillness</span><i></i><span>Craft</span><i></i><span>Restraint</span><i></i><span>Depth</span><i></i><span>Clarity</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ SYSTEM ============ -->
+    <section class="section" id="system">
+      <div class="section__head reveal">
+        <p class="section__eyebrow">The System</p>
+        <h2 class="section__title">Engineered calm,<br /><em>by design.</em></h2>
+      </div>
+
+      <div class="bento">
+        <article class="bento__card bento__card--wide reveal">
+          <div class="bento__num">01</div>
+          <div class="bento__body">
+            <h3>Focus, by architecture</h3>
+            <p>One task occupies the surface at a time. There is no sidebar to manage, no tab to lose — the interface itself refuses clutter.</p>
+          </div>
+          <div class="geo" aria-hidden="true">
+            <span class="geo__frame"></span>
+            <span class="geo__bar geo__bar--a"></span>
+            <span class="geo__bar geo__bar--b"></span>
+            <span class="geo__bar geo__bar--c"></span>
+          </div>
         </article>
-        <article class="card reveal">
-          <div class="card__icon">☾</div>
-          <h3>Night rhythm</h3>
-          <p>Soft contrast that follows the moon, not the clock. Your eyes will thank you at 2 a.m.</p>
+
+        <article class="bento__card reveal">
+          <div class="bento__num">02</div>
+          <h3>Night material</h3>
+          <p>Obsidian surfaces with warm, low-glare contrast. Built for long sessions, kind to 2 a.m. eyes.</p>
+          <div class="swatches" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
         </article>
-        <article class="card reveal">
-          <div class="card__icon">✧</div>
+
+        <article class="bento__card reveal">
+          <div class="bento__num">03</div>
           <h3>Zero noise</h3>
-          <p>No badges, no pings, no red dots. Notifications wait politely until morning.</p>
+          <p>No badges. No pings. No red dots. Nothing interrupts you before you decide to be interrupted.</p>
+          <div class="pulse" aria-hidden="true"><span></span></div>
         </article>
       </div>
     </section>
 
-    <section class="section section--philosophy" id="philosophy">
-      <blockquote class="quote reveal">
-        <p>&ldquo;The best work of my life has happened after midnight.<br />Nocturne is the first tool that feels like it agrees.&rdquo;</p>
-        <cite>— A designer, somewhere awake</cite>
+    <!-- ============ ETHOS ============ -->
+    <section class="section section--ethos" id="ethos">
+      <blockquote class="statement reveal">
+        <p>We didn&rsquo;t add features.<br />We <em>removed</em> everything<br />that wasn&rsquo;t essential.</p>
       </blockquote>
-      <div class="stats reveal">
-        <div class="stat"><strong>0</strong><span>notifications by default</span></div>
-        <div class="stat"><strong>1</strong><span>thing on your screen</span></div>
-        <div class="stat"><strong>∞</strong><span>deep work, uninterrupted</span></div>
+      <div class="metrics">
+        <div class="metric reveal">
+          <strong><span class="count" data-count="0">0</span></strong>
+          <span>Notifications by default</span>
+        </div>
+        <div class="metric reveal">
+          <strong><span class="count" data-count="12">0</span><span class="unit">ms</span></strong>
+          <span>Median interaction latency</span>
+        </div>
+        <div class="metric reveal">
+          <strong><span class="count" data-count="100">0</span><span class="unit">%</span></strong>
+          <span>Yours — local, private, exportable</span>
+        </div>
       </div>
     </section>
 
-    <section class="section section--cta" id="access">
-      <h2 class="section__title reveal">The night is<br /><em>almost ready.</em></h2>
-      <p class="section__sub reveal">We're letting people in slowly, in order. Leave your email and we'll wake you when it's your turn.</p>
-      <form class="signup reveal" action="#" onsubmit="return false">
-        <input type="email" name="email" placeholder="you@late.night" aria-label="Email address" required />
-        <button class="btn" type="submit">Join the waitlist</button>
-      </form>
-      <p class="signup__note reveal">No spam. One email, when it matters.</p>
+    <!-- ============ ACCESS ============ -->
+    <section class="section section--access" id="access">
+      <div class="access reveal">
+        <p class="section__eyebrow">Access</p>
+        <h2 class="section__title">Enter the quiet<span class="dot-accent">.</span></h2>
+        <p class="access__sub">We admit people slowly, in order. Leave your email — we&rsquo;ll wake you when it&rsquo;s your turn.</p>
+        <form class="signup" action="#" onsubmit="return false">
+          <input type="email" name="email" placeholder="you@studio.com" aria-label="Email address" required />
+          <button class="btn magnetic" type="submit"><span>Join the waitlist</span></button>
+        </form>
+        <p class="signup__note">No spam. One email, when it matters.</p>
+      </div>
     </section>
   </main>
 
   <footer class="footer">
-    <span class="footer__brand">Nocturne</span>
-    <span class="footer__hint">made during the quiet hours</span>
+    <span class="brand brand--footer"><span class="brand__mark" aria-hidden="true"></span>NOCTURNE</span>
+    <span class="footer__hint">Designed during the quiet hours</span>
     <div class="footer__links">
       <a href="#top">Top</a>
-      <a href="#features">Features</a>
+      <a href="#system">System</a>
       <a href="#access">Access</a>
     </div>
   </footer>
