@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nocturne — Built for the quiet hours</title>
+  <meta name="description" content="Nocturne is a calm, focused workspace for the hours when the world is asleep. Minimal by design. Silent by default." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%99%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="glow glow--one" aria-hidden="true"></div>
+  <div class="glow glow--two" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#top">Nocturne</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#philosophy">Philosophy</a>
+        <a href="#access">Access</a>
+      </nav>
+      <a class="btn btn--small" href="#access">Get early access</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="hero__eyebrow reveal">Now in private beta</p>
+      <h1 class="hero__title reveal">Built for the<br /><em>quiet hours.</em></h1>
+      <p class="hero__sub reveal">
+        Nocturne is a calm workspace for the hours when the world is asleep.
+        No feeds, no noise, no clutter — just you and the work that matters.
+      </p>
+      <div class="hero__actions reveal">
+        <a class="btn" href="#access">Request access</a>
+        <a class="btn btn--ghost" href="#features">See how it works</a>
+      </div>
+      <div class="hero__meta reveal">
+        <span>Minimal by design</span><i></i><span>Silent by default</span><i></i><span>Yours entirely</span>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <p class="section__eyebrow reveal">Features</p>
+      <h2 class="section__title reveal">Everything you need.<br /><em>Nothing you don't.</em></h2>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__icon">◐</div>
+          <h3>Focus mode</h3>
+          <p>One task, one surface. Everything else fades to black until you're ready for it.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">☾</div>
+          <h3>Night rhythm</h3>
+          <p>Soft contrast that follows the moon, not the clock. Your eyes will thank you at 2 a.m.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">✧</div>
+          <h3>Zero noise</h3>
+          <p>No badges, no pings, no red dots. Notifications wait politely until morning.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--philosophy" id="philosophy">
+      <blockquote class="quote reveal">
+        <p>&ldquo;The best work of my life has happened after midnight.<br />Nocturne is the first tool that feels like it agrees.&rdquo;</p>
+        <cite>— A designer, somewhere awake</cite>
+      </blockquote>
+      <div class="stats reveal">
+        <div class="stat"><strong>0</strong><span>notifications by default</span></div>
+        <div class="stat"><strong>1</strong><span>thing on your screen</span></div>
+        <div class="stat"><strong>∞</strong><span>deep work, uninterrupted</span></div>
+      </div>
+    </section>
+
+    <section class="section section--cta" id="access">
+      <h2 class="section__title reveal">The night is<br /><em>almost ready.</em></h2>
+      <p class="section__sub reveal">We're letting people in slowly, in order. Leave your email and we'll wake you when it's your turn.</p>
+      <form class="signup reveal" action="#" onsubmit="return false">
+        <input type="email" name="email" placeholder="you@late.night" aria-label="Email address" required />
+        <button class="btn" type="submit">Join the waitlist</button>
+      </form>
+      <p class="signup__note reveal">No spam. One email, when it matters.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="footer__brand">Nocturne</span>
+    <span class="footer__hint">made during the quiet hours</span>
+    <div class="footer__links">
+      <a href="#top">Top</a>
+      <a href="#features">Features</a>
+      <a href="#access">Access</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
